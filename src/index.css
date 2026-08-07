@@ -1,0 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+  --bg:        #0d1117;
+  --surface:   #161b22;
+  --surface-2: #1e242d;
+  --surface-3: #252d38;
+  --border:    #30363d;
+  --text:      #e6edf3;
+  --muted:     #7d8590;
+  --blue:      #1f6feb;
+  --blue-l:    #58a6ff;
+  --red:       #f85149;
+  --green:     #3fb950;
+
+  /* UPC stole colors */
+  --s0: #444c56;
+  --s1: #cdd9e5;
+  --s2: #d29922;
+  --s3: #db6d28;
+  --s4: #1f6feb;
+  --s5: #8957e5;
+  --s6: #1c1c1c;
+  --s7: #cd7f32;
+  --s8: #a8a9ad;
+  --s9: #b8960c;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  line-height: 1.5;
+  font-size: 15px;
+  -webkit-font-smoothing: antialiased;
+}
+
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: var(--border); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: var(--muted); }
+
+button { font-family: inherit; cursor: pointer; }
+a { color: inherit; }
+input, select { font-family: inherit; }
+
+.mono { font-family: 'JetBrains Mono', monospace; }

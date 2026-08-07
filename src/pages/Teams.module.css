@@ -1,0 +1,56 @@
+.page { max-width: 1160px; margin: 0 auto; padding: 0 20px 80px; }
+.hero { padding: 44px 0 24px; }
+.eyebrow { font-family: 'JetBrains Mono', monospace; font-size: .7rem; font-weight: 600; color: var(--blue-l); letter-spacing: .12em; text-transform: uppercase; margin-bottom: 8px; }
+.hero h1 { font-size: clamp(1.7rem, 4.5vw, 2.6rem); font-weight: 800; letter-spacing: -.025em; }
+.hero h1 em { font-style: normal; color: var(--blue-l); }
+.hero p { color: var(--muted); margin-top: 6px; font-size: .9rem; }
+
+/* year tabs */
+.yearTabs { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 28px; }
+.yearTab {
+  padding: 6px 14px; background: var(--surface); border: 1px solid var(--border);
+  border-radius: 999px; font-size: .8rem; color: var(--muted); cursor: pointer;
+  transition: all .15s; font-family: 'JetBrains Mono', monospace; font-weight: 600;
+}
+.yearTab:hover { color: var(--text); border-color: var(--blue); }
+.yearTabActive { background: var(--blue); border-color: var(--blue); color: #fff !important; }
+
+.genContent { display: flex; flex-direction: column; gap: 28px; }
+
+/* section */
+.section {}
+.sectionTitle {
+  font-size: .75rem; font-weight: 700; letter-spacing: .08em;
+  text-transform: uppercase; color: var(--muted); margin-bottom: 14px;
+  display: flex; align-items: center; gap: 10px;
+}
+.sectionTitle::after { content: ''; flex: 1; border-top: 1px solid var(--border); }
+
+/* directiva grid */
+.mdGrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 10px; }
+.mdCard {
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: 12px; padding: 16px;
+  display: flex; flex-direction: column; align-items: center;
+  text-align: center; gap: 8px; color: var(--text); cursor: pointer;
+}
+.mdName { font-weight: 600; font-size: .88rem; }
+.mdRole { font-size: .72rem; color: var(--blue-l); font-weight: 600; }
+
+/* teams */
+.teamList { display: flex; flex-direction: column; gap: 12px; }
+.teamCard { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 16px; }
+.teamHdr { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; margin-bottom: 12px; flex-wrap: wrap; }
+.teamName    { font-weight: 700; font-size: .95rem; }
+.teamContest { font-size: .75rem; color: var(--muted); margin-top: 2px; }
+.teamResult  { font-size: .78rem; font-weight: 700; color: var(--blue-l); white-space: nowrap; }
+.teamMembers { display: flex; flex-wrap: wrap; gap: 8px; }
+.teamMember {
+  display: flex; align-items: center; gap: 7px;
+  background: var(--surface-2); border: 1px solid var(--border);
+  border-radius: 8px; padding: 6px 11px; font-size: .8rem; color: var(--text); cursor: pointer;
+}
+.teamDot { width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; }
+.teamCode { font-family: 'JetBrains Mono', monospace; font-size: .67rem; color: var(--muted); margin-left: 4px; }
+
+.noTeams { font-size: .85rem; color: var(--muted); padding: 20px 0; }
