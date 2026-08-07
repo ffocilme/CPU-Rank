@@ -1,0 +1,164 @@
+{
+  "icpc": {
+    "label": "ICPC",
+    "title": "ICPC",
+    "desc": "Ha participado en ICPC.",
+    "color": "#1fce12"
+  },
+  "icpc-veteran": {
+    "label": "ICPC Veteran",
+    "title": "ICPC Veteran",
+    "desc": "Ha participado en 3 ICPC o más.",
+    "color": "#d29922"
+  },
+  "icpc-regional-finalist": {
+    "label": "ICPC Regional Finalist",
+    "title": "ICPC Regional Finalist",
+    "desc": "Ha clasificado a una Final Regional Mexicana de ICPC.",
+    "color": "#db6d28"
+  },
+  "icpc-regional-veteran": {
+    "label": "ICPC Regional Veteran",
+    "title": "ICPC Regional Veteran",
+    "desc": "Ha clasificado a 2 Finales Regionales Mexicanas de ICPC o más.",
+    "color": "#f85149"
+  },
+  "icpc-puebla-champion": {
+    "label": "ICPC Puebla Champion",
+    "title": "ICPC Puebla Champion",
+    "desc": "Fue el mejor equipo de Puebla en ICPC.",
+    "color": "#e3b341"
+  },
+  "icpc-coach": {
+    "label": "ICPC Coach",
+    "title": "ICPC Coach",
+    "desc": "Ha sido coach de ICPC.",
+    "color": "#8957e5"
+  },
+  "icpc-regional-coach": {
+    "label": "ICPC Regional Coach",
+    "title": "ICPC Regional Coach",
+    "desc": "Ha sido coach en una Final Regional Mexicana de ICPC.",
+    "color": "#a371f7"
+  },
+  "fundamentos-cpu": {
+    "label": "Fundamentos CPU",
+    "title": "Fundamentos CPU",
+    "desc": "Ha concluido el curso de Fundamentos de Programación Competitiva.",
+    "color": "#3fb950"
+  },
+  "estructuras-cpu": {
+    "label": "Estructuras CPU",
+    "title": "Estructuras CPU",
+    "desc": "Ha concluido el curso de Estructuras de Datos de Programación Competitiva.",
+    "color": "#39c5cf"
+  },
+  "avanzada-cpu": {
+    "label": "Avanzada CPU",
+    "title": "Avanzada CPU",
+    "desc": "Ha concluido el curso de Programación Competitiva Avanzada.",
+    "color": "#58a6ff"
+  },
+  "cpu-teacher": {
+    "label": "CPU Teacher",
+    "title": "CPU Teacher",
+    "desc": "Ha dado clase de algún curso o conferencia de CPU.",
+    "color": "#8957e5"
+  },
+  "cpu-problem-setter": {
+    "label": "CPU Problem Setter",
+    "title": "CPU Problem Setter",
+    "desc": "Ha propuesto algún problema de CPU.",
+    "color": "#db6d28"
+  },
+  "cpu-problem-builder": {
+    "label": "CPU Problem Builder",
+    "title": "CPU Problem Builder",
+    "desc": "Ha subido algún problema de CPU a OmegaUp.",
+    "color": "#f85149"
+  },
+  "cpu-contestant": {
+    "label": "CPU Contestant",
+    "title": "CPU Contestant",
+    "desc": "Ha participado en algún concurso interno de CPU.",
+    "color": "#58a6ff"
+  },
+  "cpu-champion": {
+    "label": "CPU Champion",
+    "title": "CPU Champion",
+    "desc": "Ha ganado algún concurso interno de CPU.",
+    "color": "#e3b341"
+  },
+  "cpu-marathoner": {
+    "label": "CPU Marathoner",
+    "title": "CPU Marathoner",
+    "desc": "Ha participado en algún hackathon de CPU.",
+    "color": "#39c5cf"
+  },
+  "cpu-hackathoner": {
+    "label": "CPU Hackathoner",
+    "title": "CPU Hackathoner",
+    "desc": "Ha ganado algún hackathon de CPU.",
+    "color": "#3fb950"
+  },
+  "cpu-coordinator": {
+    "label": "CPU Coordinator",
+    "title": "CPU Coordinator",
+    "desc": "Ha sido coordinador de CPU.",
+    "color": "#58a6ff"
+  },
+  "cpu-subcoordinator": {
+    "label": "CPU Subcoordinator",
+    "title": "CPU Subcoordinator",
+    "desc": "Ha sido subcoordinador de CPU.",
+    "color": "#8b949e"
+  },
+  "cpu-board": {
+    "label": "CPU Board",
+    "title": "CPU Board",
+    "desc": "Ha formado parte de la mesa directiva de CPU.",
+    "color": "#8957e5"
+  },
+  "cpu-organizer": {
+    "label": "CPU Organizer",
+    "title": "CPU Organizer",
+    "desc": "Ha ayudado con la organización de un evento de CPU.",
+    "color": "#39c5cf"
+  },
+  "cpu-alumni": {
+    "label": "CPU Alumni",
+    "title": "CPU Alumni",
+    "desc": "Ha concluido sus estudios de licenciatura.",
+    "color": "#58a6ff"
+  },
+  "fanger": {
+    "label": "FANGER",
+    "title": "FANGER",
+    "desc": "Ha trabajado en una FAANG.",
+    "color": "#d29922"
+  },
+  "senior-fanger": {
+    "label": "Senior FANGER",
+    "title": "Senior FANGER",
+    "desc": "Ha trabajado como senior en una FAANG.",
+    "color": "#e3b341"
+  },
+  "cpu-master-alumni": {
+    "label": "CPU Master Alumni",
+    "title": "CPU Master Alumni",
+    "desc": "Ha concluido sus estudios de maestría.",
+    "color": "#a8a9ad"
+  },
+  "cpu-doctor-alumni": {
+    "label": "CPU Doctor Alumni",
+    "title": "CPU Doctor Alumni",
+    "desc": "Ha concluido sus estudios de doctorado.",
+    "color": "#b8960c"
+  },
+  "cpu-postdoctor-alumni": {
+    "label": "CPU PostDoctor Alumni",
+    "title": "CPU PostDoctor Alumni",
+    "desc": "Ha concluido sus estudios de post-doctorado.",
+    "color": "#cd7f32"
+  }
+}

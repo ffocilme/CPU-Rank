@@ -1,0 +1,92 @@
+[
+  {
+    "level": 0,
+    "code": "UPC-0",
+    "name": "Newbie",
+    "stole": "Sin Estola",
+    "color": "var(--s0)",
+    "logic": "Traduce lógica humana elemental a código estructurado.",
+    "req": "Únete al club y asiste a tu primera sesión de entrenamiento."
+  },
+  {
+    "level": 1,
+    "code": "UPC-1",
+    "name": "Member",
+    "stole": "Blanco",
+    "color": "var(--s1)",
+    "logic": "Resuelve problemas directos de un solo paso de forma autónoma.",
+    "req": "10+ problemas en OmegaUp o Codeforces. Rating ~800. Asistencia regular un semestre."
+  },
+  {
+    "level": 2,
+    "code": "UPC-2",
+    "name": "Mid-Level",
+    "stole": "Amarillo",
+    "color": "var(--s2)",
+    "logic": "Optimiza procesos lineales y evita soluciones de fuerza bruta.",
+    "req": "30+ problemas. Rating ~1200 CF. Domina búsqueda binaria y complejidad algorítmica."
+  },
+  {
+    "level": 3,
+    "code": "UPC-3",
+    "name": "Advanced",
+    "stole": "Naranja",
+    "color": "var(--s3)",
+    "logic": "Modela problemas abstractos como redes, grafos o sistemas matemáticos.",
+    "req": "Rating ~1400 CF. Grafos básicos (BFS/DFS), árboles, matemáticas combinatorias."
+  },
+  {
+    "level": 4,
+    "code": "UPC-4",
+    "name": "Senior",
+    "stole": "Azul Rey",
+    "color": "var(--s4)",
+    "logic": "Domina la descomposición de subproblemas y combina técnicas complejas.",
+    "req": "Rating ~1700 CF. Programación dinámica avanzada, Segment Tree, flujo en redes."
+  },
+  {
+    "level": 5,
+    "code": "UPC-5",
+    "name": "Lead",
+    "stole": "Morado",
+    "color": "var(--s5)",
+    "logic": "Hito Regional. Liderazgo táctico y estrategia de equipo bajo presión.",
+    "req": "Clasificado al ICPC Regional. Rating ~1900 CF. Mentoría de miembros junior."
+  },
+  {
+    "level": 6,
+    "code": "UPC-6",
+    "name": "Senior Lead",
+    "stole": "Negro",
+    "color": "var(--s6)",
+    "logic": "Hito Top Regional / FAANG. Validación de su lógica a nivel global.",
+    "req": "Top 10 regional o entrevistas técnicas FAANG aprobadas. Rating ~2100 CF."
+  },
+  {
+    "level": 7,
+    "code": "UPC-7",
+    "name": "Architect",
+    "stole": "Bronce",
+    "color": "var(--s7)",
+    "logic": "(Consejo) Diseña la estrategia académica y el Notebook del club.",
+    "req": "Nombramiento por el Consejo. Contribución al Notebook y temarios del club."
+  },
+  {
+    "level": 8,
+    "code": "UPC-8",
+    "name": "Senior Arch",
+    "stole": "Plata",
+    "color": "var(--s8)",
+    "logic": "(Consejo) Vinculación externa y mentoría de carrera para el talento.",
+    "req": "Nombramiento por el Consejo. Red de alumni y convenios con empresas."
+  },
+  {
+    "level": 9,
+    "code": "UPC-9",
+    "name": "Chief Arch",
+    "stole": "Oro Viejo",
+    "color": "var(--s9)",
+    "logic": "(Consejo Supremo) Gobernanza, gestión institucional y cultura del club.",
+    "req": "Nombramiento supremo. Responsable de la identidad y dirección del club."
+  }
+]

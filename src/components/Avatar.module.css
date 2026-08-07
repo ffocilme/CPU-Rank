@@ -1,0 +1,21 @@
+.avatar,
+.initials {
+  border-radius: 50%;
+  border: 2px solid;
+  flex-shrink: 0;
+  display: block;
+}
+
+.avatar {
+  object-fit: cover;
+}
+
+.initials {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--surface-2);
+  font-family: 'JetBrains Mono', monospace;
+  font-weight: 700;
+  color: var(--muted);
+}

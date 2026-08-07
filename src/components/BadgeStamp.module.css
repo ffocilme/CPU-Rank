@@ -1,0 +1,106 @@
+.stamp {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  position: relative;
+}
+
+.face {
+  width: var(--sz, 76px);
+  height: var(--sz, 76px);
+  border-radius: 8px;
+  border: 2px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(var(--sz, 76px) * 0.42);
+  line-height: 1;
+  background: var(--surface-2);
+  box-shadow: 0 2px 8px rgba(0,0,0,.4), inset 0 1px 0 rgba(255,255,255,.04);
+  transition: transform .15s, box-shadow .15s, border-color .15s;
+  position: relative;
+  overflow: hidden;
+  cursor: default;
+}
+.face img { width: 72%; height: 72%; object-fit: contain; position: relative; z-index: 1; }
+
+/* perforated edge */
+.face::before {
+  content: '';
+  position: absolute;
+  inset: 3px;
+  border: 1px dashed rgba(255,255,255,.1);
+  border-radius: 5px;
+  pointer-events: none;
+}
+
+/* color tint */
+.face::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  opacity: .1;
+  border-radius: 6px;
+  background: var(--sc, var(--blue));
+}
+
+.stamp:hover .face {
+  transform: rotate(-4deg) scale(1.12);
+  box-shadow: 0 8px 24px rgba(0,0,0,.5), 0 0 0 2px var(--sc, var(--blue-l));
+  border-color: var(--sc, var(--blue-l));
+}
+
+.label {
+  font-size: .6rem;
+  font-weight: 600;
+  color: var(--muted);
+  text-align: center;
+  max-width: var(--sz, 76px);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* ── tooltip ── */
+.tooltip {
+  position: fixed;
+  z-index: 9999;
+  width: 216px;
+  background: var(--surface-3);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 12px 14px;
+  box-shadow: 0 14px 36px rgba(0,0,0,.7);
+  pointer-events: none;
+}
+
+.tooltip::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  border: 6px solid transparent;
+}
+
+.arrowDown::after {
+  top: 100%;
+  border-top-color: var(--border);
+}
+
+.arrowUp::after {
+  bottom: 100%;
+  border-bottom-color: var(--border);
+}
+
+.ttIcon  { width: 32px; height: 32px; object-fit: contain; margin-bottom: 4px; }
+.ttTitle { font-size: .82rem; font-weight: 700; color: var(--text); }
+.ttDesc  { font-size: .73rem; color: var(--muted); margin-top: 4px; line-height: 1.45; }
+.ttDate  {
+  font-size: .67rem;
+  color: var(--blue-l);
+  font-family: 'JetBrains Mono', monospace;
+  margin-top: 7px;
+  padding-top: 7px;
+  border-top: 1px solid var(--border);
+}

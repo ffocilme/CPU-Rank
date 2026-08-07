@@ -1,0 +1,76 @@
+.page { max-width: 1160px; margin: 0 auto; padding: 0 20px 80px; }
+.hero { padding: 44px 0 28px; }
+.eyebrow { font-family: 'JetBrains Mono', monospace; font-size: .7rem; font-weight: 600; color: var(--blue-l); letter-spacing: .12em; text-transform: uppercase; margin-bottom: 8px; }
+.hero h1 { display: block; visibility: visible; color: var(--text); font-size: clamp(1.7rem, 4.5vw, 2.6rem); font-weight: 800; letter-spacing: -.025em; }
+.hero h1 em { font-style: normal; color: var(--blue-l); }
+.hero p { color: var(--muted); margin-top: 6px; font-size: .9rem; }
+
+.albumGrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 14px; }
+
+.albumCard {
+  background: var(--surface); border: 1px solid var(--border);
+  border-top: 3px solid var(--ac, var(--blue));
+  border-radius: 12px; overflow: hidden; cursor: pointer;
+  text-align: left; display: block; width: 100%;
+  transition: border-color .15s, transform .12s, box-shadow .15s;
+}
+.albumCard:hover { transform: translateY(-3px); box-shadow: 0 8px 24px rgba(0,0,0,.3); border-color: var(--ac, var(--blue-l)); }
+
+.thumb { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr; gap: 2px; height: 150px; background: var(--surface-3); }
+.thumbCell { display: flex; align-items: center; justify-content: center; overflow: hidden; background: color-mix(in srgb, var(--ac, #1f6feb) 8%, var(--surface-2)); }
+.thumbCell img { width: 100%; height: 100%; object-fit: cover; }
+.thumbMain { grid-column: 1; grid-row: 1 / 3; }
+
+.albumInfo { padding: 14px; }
+.albumTitle { display: block; color: var(--text); font-weight: 700; font-size: .95rem; }
+.albumSub   { display: block; font-size: .75rem; color: var(--muted); margin-top: 3px; }
+.albumCount { display: block; font-size: .7rem; color: var(--blue-l); font-family: 'JetBrains Mono', monospace; margin-top: 6px; }
+
+/* LIGHTBOX */
+.lbOverlay {
+  position: fixed; inset: 0; z-index: 200;
+  background: rgba(0,0,0,.88); backdrop-filter: blur(8px);
+  display: flex; align-items: flex-start; justify-content: center;
+  padding: 20px;
+  animation: fadeIn .15s ease;
+}
+@keyframes fadeIn { from { opacity: 0 } to { opacity: 1 } }
+
+.lbPanel {
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: 14px; width: 100%; max-width: 900px;
+  max-height: 90vh; display: flex; flex-direction: column;
+  overflow: hidden;
+}
+.lbBar {
+  display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  padding: 14px 20px; border-bottom: 1px solid var(--border); flex-shrink: 0; flex-wrap: wrap;
+}
+.lbTitle { font-weight: 700; font-size: 1rem; display: block; }
+.lbSub   { font-size: .75rem; color: var(--muted); display: block; margin-top: 2px; }
+.lbClose {
+  background: var(--surface-2); border: 1px solid var(--border);
+  border-radius: 8px; padding: 7px 14px;
+  color: var(--text); font-size: .85rem; cursor: pointer;
+  transition: border-color .15s; flex-shrink: 0;
+}
+.lbClose:hover { border-color: var(--blue-l); }
+
+.lbBody { overflow-y: auto; padding: 20px; flex: 1; }
+.photoGrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 12px; }
+.photoCell { display: flex; flex-direction: column; gap: 6px; border: 0; padding: 0; color: inherit; text-align: inherit; cursor: pointer; background: none; }
+.photoEmoji {
+  aspect-ratio: 4/3; border-radius: 8px;
+  background: var(--surface-2); border: 1px solid var(--border);
+  display: flex; align-items: center; justify-content: center; font-size: 3rem;
+  transition: border-color .15s;
+}
+.photoEmoji img { width: 100%; height: 100%; object-fit: cover; border-radius: inherit; }
+.photoEmoji:hover { border-color: var(--blue-l); }
+.photoCaption { font-size: .73rem; color: var(--muted); text-align: center; }
+.photoPreview { position: absolute; inset: 0; z-index: 1; display: flex; align-items: center; justify-content: center; padding: 24px; background: rgba(0,0,0,.78); }
+.photoPreviewContent { display: flex; flex-direction: column; align-items: center; gap: 14px; max-width: 720px; width: 100%; }
+.photoPreviewImage { width: min(84vw, 900px); max-height: 72vh; object-fit: contain; border: 1px solid var(--border); border-radius: 10px; background: var(--surface-2); }
+.photoPreviewCaption { color: var(--text); font-size: .85rem; text-align: center; }
+.emptyGallery { padding: 56px 20px; background: var(--surface); border: 1px solid var(--border); border-radius: 12px; color: var(--muted); text-align: center; }
+.emptyGallery code { color: var(--text); font-family: 'JetBrains Mono', monospace; font-size: .8em; }
